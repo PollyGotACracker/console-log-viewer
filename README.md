@@ -2,6 +2,8 @@
 
 JavaScript 함수를 실행하고 console 출력을 화면에서 확인하는 도구
 
+[데모](https://pollygotacracker.github.io/console-log-viewer/)
+
 ![Console Log Viewer 화면](docs/screenshot.png)
 
 ## 주요 기능
